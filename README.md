@@ -1,4 +1,4 @@
-.# Credit Scoring Minorista — Contexto Argentino (Nivel Junior)
+# Credit Scoring Minorista — Contexto Argentino (Nivel Junior)
 
 Modelo de probabilidad de default (`PD`) a 12 meses y política de originación para **préstamos personales minoristas en pesos constantes**, adaptado a variables reales del mercado financiero argentino (**Situación BCRA, RCI, tipo de empleo, cuenta sueldo, uso de tarjetas y cheques rechazados**).
 
